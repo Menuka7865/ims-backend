@@ -9,6 +9,4 @@ docker-compose*.yml
 npm-debug.log
 .prettierrc
 eslint.config.mjs
-nest-cli.json
-tsconfig*.json
 test
